@@ -1,6 +1,6 @@
-# Phishing Detector
+# Phishing Detector (totally not copying @debocoderoid)
 
-A model to detect if a link is a phishing link or not.
+A model to detect if a link is a phishing link or not. 
 
 # References
 
